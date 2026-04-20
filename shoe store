@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shoe Store</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+  <!-- Navbar -->
+  <nav class="bg-black text-white p-4 flex justify-between">
+    <h1 class="text-xl font-bold">StepStyle</h1>
+    <ul class="flex gap-6">
+      <li><a href="#" class="hover:text-gray-300">Home</a></li>
+      <li><a href="#products" class="hover:text-gray-300">Shop</a></li>
+      <li><a href="#contact" class="hover:text-gray-300">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="bg-white text-center py-16">
+    <h2 class="text-4xl font-bold mb-4">Find Your Perfect Pair</h2>
+    <p class="text-gray-600 mb-6">Trendy, comfortable, and affordable shoes</p>
+    <button class="bg-black text-white px-6 py-2 rounded">Shop Now</button>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="p-8">
+    <h3 class="text-2xl font-bold mb-6">Featured Shoes</h3>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      
+      <!-- Product Card -->
+      <div class="bg-white p-4 rounded shadow">
+        <img src="https://via.placeholder.com/300" class="w-full mb-4">
+        <h4 class="font-bold">Sneaker Pro</h4>
+        <p class="text-gray-600">$50</p>
+        <button class="mt-2 bg-black text-white px-4 py-1 rounded">Add to Cart</button>
+      </div>
+
+      <div class="bg-white p-4 rounded shadow">
+        <img src="https://via.placeholder.com/300" class="w-full mb-4">
+        <h4 class="font-bold">Classic Leather</h4>
+        <p class="text-gray-600">$70</p>
+        <button class="mt-2 bg-black text-white px-4 py-1 rounded">Add to Cart</button>
+      </div>
+
+      <div class="bg-white p-4 rounded shadow">
+        <img src="https://via.placeholder.com/300" class="w-full mb-4">
+        <h4 class="font-bold">Running Max</h4>
+        <p class="text-gray-600">$65</p>
+        <button class="mt-2 bg-black text-white px-4 py-1 rounded">Add to Cart</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="bg-black text-white text-center p-6 mt-8">
+    <p>Contact us: stepstyle@email.com</p>
+    <p>&copy; 2026 StepStyle. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
